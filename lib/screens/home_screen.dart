@@ -11,9 +11,24 @@ class HomeScreen extends StatefulWidget {
 
 class _HomeScreenState extends State<HomeScreen> {
   List<Product> products = [
-    Product("Laptop", 1500, "High performance laptop"),
-    Product("Smartphone", 900, "Latest generation smartphone"),
-    Product("Tablet", 600, "Portable tablet device"),
+    Product(
+      "Laptop",
+      1500,
+      "High performance laptop",
+      "assets/images/laptop.jpg",
+    ),
+    Product(
+      "Smartphone",
+      900,
+      "Latest generation smartphone",
+      "assets/images/phone.jpg",
+    ),
+    Product(
+      "Tablet",
+      600,
+      "Portable tablet device",
+      "assets/images/tablet.jpg",
+    ),
   ];
 
   @override

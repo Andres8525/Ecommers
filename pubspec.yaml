@@ -87,3 +87,9 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+
+flutter:
+  assets:
+    - assets/images/laptop.jpg
+    - assets/images/phone.jpg
+    - assets/images/tablet.jpg
